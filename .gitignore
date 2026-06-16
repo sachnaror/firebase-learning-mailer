@@ -1,0 +1,11 @@
+.firebase/
+.firebaserc
+.venv/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+functions/venv/
+functions/.venv/
+functions/__pycache__/
+functions/*.pyc
+functions/.env

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Learning Mailer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section id="pinPanel" class="pin-panel">
+        <div>
+          <p class="eyebrow">Private dashboard</p>
+          <h1>Learning Mailer</h1>
+          <p class="subtle">Enter your PIN to edit schedules, prompts, email, and send a digest now.</p>
+        </div>
+        <form id="pinForm" class="pin-form">
+          <input id="pinInput" type="password" inputmode="numeric" autocomplete="current-password" placeholder="PIN" />
+          <button type="submit">Unlock</button>
+        </form>
+        <p id="pinError" class="error"></p>
+      </section>
+
+      <section id="appPanel" class="app-panel hidden">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Firebase + Python</p>
+            <h1>Learning Mailer</h1>
+          </div>
+          <div class="actions">
+            <button id="refreshBtn" class="ghost" title="Refresh">Refresh</button>
+            <button id="saveBtn" title="Save changes">Save</button>
+          </div>
+        </header>
+
+        <div id="status" class="status">Ready</div>
+        <section id="jobsGrid" class="jobs-grid"></section>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
